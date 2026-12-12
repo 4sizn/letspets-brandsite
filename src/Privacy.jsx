@@ -1,5 +1,5 @@
 // 개정 시 시행일만 갱신한다 (최초 작성일은 고정).
-const EFFECTIVE_DATE = "2026년 10월 20일";
+const EFFECTIVE_DATE = "2026년 12월 12일";
 const FIRST_WRITTEN_DATE = "2026년 7월 29일";
 
 export default function PrivacyPolicyPage() {
@@ -85,14 +85,18 @@ export default function PrivacyPolicyPage() {
                   2. 수집·처리하는 정보
                 </h2>
                 <p >
-                  Garden Eel Cove와 모아, 유리 카메라, letspets:강아지장난감은 광고·분석
-                  SDK를 포함하지 않습니다. 모아와 유리 카메라, letspets:강아지장난감은
-                  네트워크 통신을 하지 않습니다. letspets:강아지장난감은 계정을 만들지
+                  Garden Eel Cove와 유리 카메라, letspets:강아지장난감은 광고·분석
+                  SDK를 포함하지 않습니다. 유리 카메라와 letspets:강아지장난감은
+                  네트워크 통신을 하지 않습니다. 모아는 광고 요청과 새 버전 확인을
+                  제외하면 네트워크 통신을 하지 않습니다. 새 버전 확인은 앱을 열 때
+                  Apple의 App Store 조회 주소(itunes.apple.com)에 앱 번들 ID와 기기
+                  지역만 보내 최신 버전 번호를 받아 옵니다. letspets:강아지장난감은 계정을 만들지
                   않고, 사진을 포함해 어떤 정보도 수집하거나 기기 밖으로 보내지 않습니다.
                   모아와 지뢰찾기:구름, 유리 카메라는 사진과 영상, 분석 결과를 서버로
                   보내지 않으며, 세 앱 모두 계정을 만들지 않습니다. Lonely Candle과
                   Swing Golf, 지뢰찾기:구름도 계정, 연락처, 위치, 사진·파일, 결제 정보를
-                  직접 수집하거나 요구하지 않습니다. 다만 세 앱에 표시되는 광고를 제공·측정·
+                  직접 수집하거나 요구하지 않습니다. 다만 모아와 Lonely Candle, Swing Golf,
+                  지뢰찾기:구름에 표시되는 광고를 제공·측정·
                   사기 방지하기 위해 Google Mobile Ads SDK(AdMob)가 아래 정보를
                   자동으로 처리할 수 있습니다.
                 </p>
@@ -107,6 +111,12 @@ export default function PrivacyPolicyPage() {
                   처리하며, 처리 범위와 보관 방식에는 Google의 개인정보처리방침이
                   적용됩니다. letspets는 광고 SDK가 수집한 원시 식별자에 접근하거나
                   이를 판매하지 않습니다.
+                </p>
+                <p >
+                  모아는 비개인화 광고만 요청합니다(npa=1). 앱 추적 투명성(ATT) 동의를
+                  요청하지 않으며 광고 식별자(IDFA)를 사용하지 않습니다. 스크린샷
+                  이미지, 인식한 문자, 태그, 분류 결과는 광고 요청에 포함되지 않으며,
+                  광고는 이용자의 보관함 내용을 근거로 선택되지 않습니다.
                 </p>
               </section>
 
@@ -428,7 +438,7 @@ export default function PrivacyPolicyPage() {
                 <h2 >5. 제3자 제공 및 광고 동의</h2>
                 <p >
                   letspets는 이용자 정보를 직접 판매하거나 광고주에게 제공하지
-                  않습니다. Lonely Candle과 Swing Golf, 지뢰찾기:구름은 Google Mobile Ads SDK를 통해
+                  않습니다. 모아와 Lonely Candle, Swing Golf, 지뢰찾기:구름은 Google Mobile Ads SDK를 통해
                   광고를 제공하며, Google은 위 2항의 정보를 자체 개인정보처리방침에
                   따라 처리할 수 있습니다. Google의 처리 방식은{" "}
                   <a
@@ -440,11 +450,12 @@ export default function PrivacyPolicyPage() {
                   에서 확인할 수 있습니다.
                 </p>
                 <p >
-                  세 앱은 필요한 지역에서 Google User Messaging Platform(UMP)을 통해
+                  Lonely Candle과 Swing Golf, 지뢰찾기:구름은 필요한 지역에서 Google User Messaging Platform(UMP)을 통해
                   광고 관련 동의를 요청하고, 동의 상태를 확인할 수 없거나 동의가
                   필요한데 완료되지 않은 경우 광고 요청을 시작하지 않습니다. 동의
                   선택과 관련한 안내·철회 경로는 Google이 제공하는 동의 화면에
-                  표시됩니다.
+                  표시됩니다. 모아는 비개인화 광고만 요청하고 추적 동의를 요청하지
+                  않습니다.
                 </p>
                 <ul >
                   <li>
@@ -504,7 +515,7 @@ export default function PrivacyPolicyPage() {
                 <ul >
                   <li>
                     letspets는 계정·연락처 등 이용자 데이터를 자체 서버에 저장하지
-                    않습니다. 다만 Lonely Candle과 Swing Golf, 지뢰찾기:구름의 광고 제공 과정에서
+                    않습니다. 다만 모아와 Lonely Candle, Swing Golf, 지뢰찾기:구름의 광고 제공 과정에서
                     Google이 처리하는 정보의 보관·삭제는 Google의 개인정보처리방침을
                     따릅니다.
                   </li>
@@ -522,8 +533,8 @@ export default function PrivacyPolicyPage() {
               <section>
                 <h2 >8. 안전한 데이터 처리</h2>
                 <p >
-                  letspets는 계정·연락처 정보를 자체 서버에 저장하지 않습니다. Lonely
-                  Candle과 Swing Golf, 지뢰찾기:구름의 광고 요청은 TLS가 적용된 Google Mobile Ads SDK를
+                  letspets는 계정·연락처 정보를 자체 서버에 저장하지 않습니다. 모아와
+                  Lonely Candle, Swing Golf, 지뢰찾기:구름의 광고 요청은 TLS가 적용된 Google Mobile Ads SDK를
                   통해 처리되며, Google이 처리하는 광고 정보의 보안은 Google의 정책과
                   기술적 보호조치를 따릅니다.
                 </p>
@@ -538,7 +549,7 @@ export default function PrivacyPolicyPage() {
               <section>
                 <h2 >9. 아동의 개인정보</h2>
                 <p >
-                  letspets는 연령을 묻거나 저장하지 않습니다. 다만 Lonely Candle과
+                  letspets는 연령을 묻거나 저장하지 않습니다. 다만 모아와 Lonely Candle,
                   Swing Golf, 지뢰찾기:구름의 광고 SDK는 위 2항에 적힌 정보를 처리할 수 있습니다. 보호자는
                   자녀의 앱 사용과 광고 관련 선택에 관한 문의를 아래 연락처로
                   보내실 수 있습니다.

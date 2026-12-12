@@ -1,7 +1,7 @@
 // English translation of Privacy.jsx. Keep it in step with the Korean page;
 // the Korean version prevails. Update only the effective date on revision
 // (the first-written date is fixed).
-const EFFECTIVE_DATE = "October 20, 2026";
+const EFFECTIVE_DATE = "December 12, 2026";
 const FIRST_WRITTEN_DATE = "July 29, 2026";
 
 export default function PrivacyPolicyEnPage() {
@@ -91,10 +91,14 @@ export default function PrivacyPolicyEnPage() {
                   2. Information collected and processed
                 </h2>
                 <p >
-                  Garden Eel Cove, Moa, Glass Camera and letspets: Games for
-                  Dogs do not include any advertising or analytics SDK. Moa,
-                  Glass Camera and letspets: Games for Dogs do not communicate
-                  over the network. letspets: Games for Dogs creates no account
+                  Garden Eel Cove, Glass Camera and letspets: Games for Dogs do
+                  not include any advertising or analytics SDK. Glass Camera and
+                  letspets: Games for Dogs do not communicate over the network.
+                  Apart from ad requests and the new-version check, Moa performs
+                  no network requests. The new-version check runs when you open
+                  the app and sends only the app bundle ID and device region to
+                  Apple's App Store lookup address (itunes.apple.com) to get the
+                  latest version number. letspets: Games for Dogs creates no account
                   and does not collect any information, including photos, or
                   send it off the device. Moa, Cloud Minesweeper and Glass
                   Camera do not send photos, videos or analysis results to a
@@ -102,7 +106,8 @@ export default function PrivacyPolicyEnPage() {
                   Candle, Swing Golf and Cloud Minesweeper also do not directly
                   collect or ask for accounts, contacts, location, photos or
                   files, or payment information. However, to serve and measure
-                  the ads shown in these three apps and to prevent fraud, the
+                  the ads shown in Moa, Lonely Candle, Swing Golf and Cloud
+                  Minesweeper and to prevent fraud, the
                   Google Mobile Ads SDK (AdMob) may automatically process the
                   following information.
                 </p>
@@ -118,6 +123,14 @@ export default function PrivacyPolicyEnPage() {
                   governs the scope of processing and how it is retained.
                   letspets does not access or sell the raw identifiers collected
                   by the ad SDK.
+                </p>
+                <p >
+                  Moa requests non-personalized ads only (npa=1). It does not
+                  present the App Tracking Transparency prompt and does not use
+                  the advertising identifier (IDFA). Screenshot images,
+                  recognized text, tags and categories are never included in an
+                  ad request, and ads are not selected from the contents of your
+                  library.
                 </p>
               </section>
 
@@ -482,8 +495,8 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >5. Provision to third parties and ad consent</h2>
                 <p >
                   letspets does not directly sell user information or provide it
-                  to advertisers. Lonely Candle, Swing Golf and Cloud Minesweeper
-                  serve ads through the Google Mobile Ads SDK, and Google may
+                  to advertisers. Moa, Lonely Candle, Swing Golf and Cloud
+                  Minesweeper serve ads through the Google Mobile Ads SDK, and Google may
                   process the information in Section 2 above under its own
                   privacy policy. You can find how Google processes it in the{" "}
                   <a
@@ -495,13 +508,15 @@ export default function PrivacyPolicyEnPage() {
                   .
                 </p>
                 <p >
-                  In regions where it is required, the three apps request
+                  In regions where it is required, Lonely Candle, Swing Golf and
+                  Cloud Minesweeper request
                   ad-related consent through the Google User Messaging Platform
                   (UMP), and they do not start ad requests if the consent status
                   cannot be confirmed or if consent is required but has not been
                   completed. Information about consent choices and how to
                   withdraw them is shown on the consent screen provided by
-                  Google.
+                  Google. Moa requests non-personalized ads only and does not ask
+                  for tracking consent.
                 </p>
                 <ul >
                   <li>
@@ -566,7 +581,7 @@ export default function PrivacyPolicyEnPage() {
                     letspets does not store user data such as accounts or
                     contacts on its own servers. However, retention and deletion
                     of the information Google processes in the course of serving
-                    ads in Lonely Candle, Swing Golf and Cloud Minesweeper follow
+                    ads in Moa, Lonely Candle, Swing Golf and Cloud Minesweeper follow
                     Google's Privacy Policy.
                   </li>
                   <li>
@@ -585,8 +600,8 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >8. Secure data handling</h2>
                 <p >
                   letspets does not store account or contact information on its
-                  own servers. Ad requests in Lonely Candle, Swing Golf and Cloud
-                  Minesweeper are handled through the Google Mobile Ads SDK with
+                  own servers. Ad requests in Moa, Lonely Candle, Swing Golf and
+                  Cloud Minesweeper are handled through the Google Mobile Ads SDK with
                   TLS applied, and the security of the ad information Google
                   processes follows Google's policies and technical safeguards.
                 </p>
@@ -604,7 +619,7 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >9. Children's personal information</h2>
                 <p >
                   letspets does not ask for or store age. However, the ad SDK in
-                  Lonely Candle, Swing Golf and Cloud Minesweeper may process the
+                  Moa, Lonely Candle, Swing Golf and Cloud Minesweeper may process the
                   information listed in Section 2 above. Parents and guardians
                   can send questions about their child's use of the apps and
                   ad-related choices to the contact below.
