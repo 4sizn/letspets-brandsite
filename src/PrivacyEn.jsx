@@ -94,11 +94,15 @@ export default function PrivacyPolicyEnPage() {
                   Garden Eel Cove, Glass Camera and letspets: Games for Dogs do
                   not include any advertising or analytics SDK. Glass Camera and
                   letspets: Games for Dogs do not communicate over the network.
-                  Apart from ad requests and the new-version check, Moa performs
-                  no network requests. The new-version check runs when you open
+                  Apart from ad requests, the new-version check and, if you turn it on,
+                  the iCloud original download, Moa performs no network requests. The new-version check runs when you open
                   the app and sends only the app bundle ID and device region to
-                  Apple's App Store lookup address (itunes.apple.com) to get the
-                  latest version number. letspets: Games for Dogs creates no account
+                  Apple's App Store lookup address (itunes.apple.com) to get the latest version number. Moa's ‘Download iCloud originals’
+                  setting is off by default; while it is off, screenshots whose original
+                  is stored only in iCloud are skipped and nothing is downloaded. If you
+                  turn it on, Moa asks Apple Photos (PhotoKit) to download those originals
+                  from your iCloud Photos for on-device analysis, and no images or analysis
+                  results are sent to Apple or anywhere else. letspets: Games for Dogs creates no account
                   and does not collect any information, including photos, or
                   send it off the device. Moa, Cloud Minesweeper and Glass
                   Camera do not send photos, videos or analysis results to a
@@ -226,8 +230,10 @@ export default function PrivacyPolicyEnPage() {
                       <li>
                         <strong >Storage and transmission</strong>:
                         Does not copy original photos and does not touch albums in
-                        the Photos app. Images and recognized text are not sent
-                        outside the device. Originals are deleted only when you
+                        the Photos app. Images and recognized text are not sent outside the device.
+                        Originals stored only in iCloud are downloaded from your iCloud
+                        Photos only if you turn on ‘Download iCloud originals’, which is
+                        off by default. Originals are deleted only when you
                         choose ‘Also delete original’ and allow it in the iOS
                         confirmation dialog, and deleted originals are moved to
                         ‘Recently Deleted’ in the Photos app. ‘Remove from Moa
