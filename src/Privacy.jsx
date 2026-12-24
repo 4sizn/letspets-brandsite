@@ -1,5 +1,5 @@
 // 개정 시 시행일만 갱신한다 (최초 작성일은 고정).
-const EFFECTIVE_DATE = "2026년 12월 12일";
+const EFFECTIVE_DATE = "2026년 12월 31일";
 const FIRST_WRITTEN_DATE = "2026년 7월 29일";
 
 export default function PrivacyPolicyPage() {
@@ -14,6 +14,14 @@ export default function PrivacyPolicyPage() {
             </h1>
             <p >
               시행일 : {EFFECTIVE_DATE} ｜ 최초 작성일 : {FIRST_WRITTEN_DATE}
+            </p>
+            <p >
+              <strong >개정 예고 (2026년 12월 24일 안내)</strong> : 이
+              개정 방침은 {EFFECTIVE_DATE}부터 시행합니다. 바뀌는 내용은 2항,
+              4항, 5항의 모아 광고 동의 확인과 동의 창에 관한 설명뿐이며, 다른
+              앱에 대한 내용은 바뀌지 않습니다. 2026년 12월 30일까지는 이전
+              방침이 적용되고, 그때까지 배포된 모아에는 동의 창이 없습니다. 동의
+              창은 시행일 이후 나오는 버전부터 들어갑니다.
             </p>
             <p >
               <a href="/privacy/en" lang="en">English</a>

@@ -1,7 +1,7 @@
 // English translation of Privacy.jsx. Keep it in step with the Korean page;
 // the Korean version prevails. Update only the effective date on revision
 // (the first-written date is fixed).
-const EFFECTIVE_DATE = "December 12, 2026";
+const EFFECTIVE_DATE = "December 31, 2026";
 const FIRST_WRITTEN_DATE = "July 29, 2026";
 
 export default function PrivacyPolicyEnPage() {
@@ -16,6 +16,15 @@ export default function PrivacyPolicyEnPage() {
             </h1>
             <p >
               Effective date: {EFFECTIVE_DATE} ｜ First written: {FIRST_WRITTEN_DATE}
+            </p>
+            <p >
+              <strong >Notice of changes (posted December 24, 2026)</strong>:
+              This revised policy takes effect on {EFFECTIVE_DATE}. The only
+              changes are in Sections 2, 4 and 5, about Moa's ad consent check
+              and consent form; nothing changes for the other apps. The previous
+              policy applies through December 30, 2026, and versions of Moa
+              released until then have no consent form. The form is included
+              starting with versions released on or after the effective date.
             </p>
             <p >
               <a href="/privacy" lang="ko">한국어</a>
