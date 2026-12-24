@@ -1,7 +1,7 @@
 // English translation of Privacy.jsx. Keep it in step with the Korean page;
 // the Korean version prevails. Update only the effective date on revision
 // (the first-written date is fixed).
-const EFFECTIVE_DATE = "December 12, 2026";
+const EFFECTIVE_DATE = "December 31, 2026";
 const FIRST_WRITTEN_DATE = "July 29, 2026";
 
 export default function PrivacyPolicyEnPage() {
@@ -16,6 +16,15 @@ export default function PrivacyPolicyEnPage() {
             </h1>
             <p >
               Effective date: {EFFECTIVE_DATE} ｜ First written: {FIRST_WRITTEN_DATE}
+            </p>
+            <p >
+              <strong >Notice of changes (posted December 24, 2026)</strong>:
+              This revised policy takes effect on {EFFECTIVE_DATE}. The only
+              changes are in Sections 2, 4 and 5, about Moa's ad consent check
+              and consent form; nothing changes for the other apps. The previous
+              policy applies through December 30, 2026, and versions of Moa
+              released until then have no consent form. The form is included
+              starting with versions released on or after the effective date.
             </p>
             <p >
               <a href="/privacy" lang="ko">한국어</a>
@@ -94,7 +103,7 @@ export default function PrivacyPolicyEnPage() {
                   Garden Eel Cove, Glass Camera and letspets: Games for Dogs do
                   not include any advertising or analytics SDK. Glass Camera and
                   letspets: Games for Dogs do not communicate over the network.
-                  Apart from ad requests, the new-version check and, if you turn it on,
+                  Apart from ad requests, the ad consent check, the new-version check and, if you turn it on,
                   the iCloud original download, Moa performs no network requests. The new-version check runs when you open
                   the app and sends only the app bundle ID and device region to
                   Apple's App Store lookup address (itunes.apple.com) to get the latest version number. Moa's ‘Download iCloud originals’
@@ -452,7 +461,9 @@ export default function PrivacyPolicyEnPage() {
                     have edited, only in the app's storage area on the iPhone.
                     This file is excluded from iCloud backup and disappears when
                     you delete the app. Original photos are deleted only when you
-                    choose to delete them yourself.
+                    choose to delete them yourself. Your choice in the ad consent
+                    form is also stored on the device and is passed to Google with
+                    ad requests.
                   </li>
                   <li>
                     <strong >Cloud Minesweeper</strong>:
@@ -521,8 +532,19 @@ export default function PrivacyPolicyEnPage() {
                   cannot be confirmed or if consent is required but has not been
                   completed. Information about consent choices and how to
                   withdraw them is shown on the consent screen provided by
-                  Google. Moa requests non-personalized ads only and does not ask
-                  for tracking consent.
+                  Google.
+                </p>
+                <p >
+                  When you open Moa, it uses Google UMP to check whether ad
+                  consent is required where you are, which sends app identifiers
+                  and device information to Google. Where it is required, such as
+                  the European Economic Area, the UK and Switzerland, Moa shows
+                  Google's consent form and requests no ads until you answer. You
+                  can change or withdraw your choice at any time under Privacy
+                  options in Moa's Settings. The form also lists personalized
+                  advertising as a purpose, but whatever you choose, Moa requests
+                  only non-personalized ads and every other feature works the
+                  same. Moa does not present the App Tracking Transparency prompt.
                 </p>
                 <ul >
                   <li>
