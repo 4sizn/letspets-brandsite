@@ -587,7 +587,8 @@ export default function PrivacyPolicyEnPage() {
                   app identifiers and device information to Google. Where it is
                   required, such as the European Economic Area, the UK and
                   Switzerland, it first shows Google's consent form and requests no
-                  ads until you answer. If the consent status cannot be confirmed,
+                  ads until you answer. Ads may still appear if you do not
+                  consent. If the consent status cannot be confirmed,
                   it requests no ads until you open the app again, and the camera
                   keeps working. Where consent is required, you can change or
                   withdraw your choice under Ad privacy options on the app's
