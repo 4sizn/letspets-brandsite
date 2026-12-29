@@ -21,10 +21,21 @@ export default function PrivacyPolicyEnPage() {
               <strong >Notice of changes (posted December 24, 2026)</strong>:
               This revised policy takes effect on {EFFECTIVE_DATE}. The only
               changes are in Sections 2, 4 and 5, about Moa's ad consent check
-              and consent form; nothing changes for the other apps. The previous
+              and consent form, and the Glass Camera correction below; nothing
+              changes for the other apps. The previous
               policy applies through December 30, 2026, and versions of Moa
               released until then have no consent form. The form is included
               starting with versions released on or after the effective date.
+            </p>
+            <p >
+              <strong >Glass Camera correction (posted December 29, 2026)</strong>:
+              The previous policy said that Glass Camera has no advertising SDK
+              and does not communicate over the network. That was wrong: since
+              version 1.0.2 it shows Google AdMob ads and presents the App
+              Tracking Transparency prompt. We corrected Sections 2, 5, 7, 8 and
+              9 on this point, and Sections 3, 4 and 7 on how captures are kept.
+              What this policy says about Glass Camera already applies to the
+              version now available, without waiting for the effective date.
             </p>
             <p >
               <a href="/privacy" lang="ko">한국어</a>
@@ -100,9 +111,12 @@ export default function PrivacyPolicyEnPage() {
                   2. Information collected and processed
                 </h2>
                 <p >
-                  Garden Eel Cove, Glass Camera and letspets: Games for Dogs do
-                  not include any advertising or analytics SDK. Glass Camera and
-                  letspets: Games for Dogs do not communicate over the network.
+                  Garden Eel Cove and letspets: Games for Dogs do
+                  not include any advertising or analytics SDK. letspets: Games
+                  for Dogs does not communicate over the network. Glass Camera
+                  includes the Google Mobile Ads SDK since version 1.0.2; apart
+                  from that SDK's ad-related traffic and, from version 1.0.3, the
+                  ad consent check, it performs no network requests.
                   Apart from ad requests, the ad consent check, the new-version check and, if you turn it on,
                   the iCloud original download, Moa performs no network requests. The new-version check runs when you open
                   the app and sends only the app bundle ID and device region to
@@ -119,8 +133,9 @@ export default function PrivacyPolicyEnPage() {
                   Candle, Swing Golf and Cloud Minesweeper also do not directly
                   collect or ask for accounts, contacts, location, photos or
                   files, or payment information. However, to serve and measure
-                  the ads shown in Moa, Lonely Candle, Swing Golf and Cloud
-                  Minesweeper and to prevent fraud, the
+                  the ads shown in Moa, Lonely Candle, Swing Golf, Cloud
+                  Minesweeper and Glass Camera (since version 1.0.2) and to
+                  prevent fraud, the
                   Google Mobile Ads SDK (AdMob) may automatically process the
                   following information.
                 </p>
@@ -144,6 +159,19 @@ export default function PrivacyPolicyEnPage() {
                   recognized text, tags and categories are never included in an
                   ad request, and ads are not selected from the contents of your
                   library.
+                </p>
+                <p >
+                  Since version 1.0.2, Glass Camera may show a full-screen ad before
+                  it opens the recent capture screen. It does not limit requests to
+                  non-personalized ads, so personalized ads may appear. When you
+                  open the app, it presents the App Tracking Transparency prompt
+                  after checking the camera permission, and the ad SDK can use the
+                  advertising identifier (IDFA) only if you allow it. If you
+                  decline, ads may still appear and every feature works the same.
+                  You can change this choice at any time in iOS Settings under
+                  Privacy &amp; Security &gt; Tracking. The app does not put camera
+                  frames, photos or videos you take, or recorded sound into ad
+                  requests.
                 </p>
               </section>
 
@@ -386,9 +414,10 @@ export default function PrivacyPolicyEnPage() {
                       </li>
                       <li>
                         <strong >Storage and transmission</strong>:
-                        Saving happens only on your device. If saving to the
-                        library fails, the result is kept in the app so you can
-                        save or share it again.
+                        The app saves results only on your device and does not send
+                        them to a server. A copy also stays in the app, so even if
+                        saving to the library fails you can see the latest result
+                        on the recent capture screen (Section 4 below).
                       </li>
                     </ul>
                   </div>
@@ -480,11 +509,17 @@ export default function PrivacyPolicyEnPage() {
                     <strong >Glass Camera</strong>:
                     Records the chosen glass pattern and dial values (cell size,
                     curvature, thickness, etc.) only in the app's storage area on
-                    the iPhone. Photos and videos you take stay briefly in the
-                    app's temporary area before being added to the photo library,
-                    and are cleaned up once saving to the library is complete. It
-                    is not information that can identify you, and the settings
-                    and temporary files disappear when you delete the app.
+                    the iPhone. Photos and videos you take are added to the photo
+                    library and also stay in the app's storage area; they are not
+                    deleted automatically once saving to the library is complete.
+                    Photo files also record processing details such as the glass
+                    values and field of view used. The ad SDK may store
+                    information needed to serve ads on the device and, from
+                    version 1.0.3, the choices you make in the ad consent form.
+                    Deleting the app removes the settings, photos and videos in
+                    the app's storage area; what was saved to the photo library
+                    remains. Depending on your operating system settings, files in
+                    the app's storage area may be included in device backups.
                   </li>
                   <li>
                     <strong >letspets: Games for Dogs</strong>:
@@ -512,8 +547,8 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >5. Provision to third parties and ad consent</h2>
                 <p >
                   letspets does not directly sell user information or provide it
-                  to advertisers. Moa, Lonely Candle, Swing Golf and Cloud
-                  Minesweeper serve ads through the Google Mobile Ads SDK, and Google may
+                  to advertisers. Moa, Lonely Candle, Swing Golf, Cloud
+                  Minesweeper and Glass Camera (since version 1.0.2) serve ads through the Google Mobile Ads SDK, and Google may
                   process the information in Section 2 above under its own
                   privacy policy. You can find how Google processes it in the{" "}
                   <a
@@ -545,6 +580,21 @@ export default function PrivacyPolicyEnPage() {
                   advertising as a purpose, but whatever you choose, Moa requests
                   only non-personalized ads and every other feature works the
                   same. Moa does not present the App Tracking Transparency prompt.
+                </p>
+                <p >
+                  From version 1.0.3, when you open Glass Camera, it uses Google UMP
+                  to check whether ad consent is required where you are, which sends
+                  app identifiers and device information to Google. Where it is
+                  required, such as the European Economic Area, the UK and
+                  Switzerland, it first shows Google's consent form and requests no
+                  ads until you answer. Ads may still appear if you do not
+                  consent. If the consent status cannot be confirmed,
+                  it requests no ads until you open the app again, and the camera
+                  keeps working. Where consent is required, you can change or
+                  withdraw your choice under Ad privacy options on the app's
+                  information screen. The App Tracking Transparency prompt comes
+                  after this check. Version 1.0.2 has neither this check nor the
+                  consent form.
                 </p>
                 <ul >
                   <li>
@@ -609,12 +659,15 @@ export default function PrivacyPolicyEnPage() {
                     letspets does not store user data such as accounts or
                     contacts on its own servers. However, retention and deletion
                     of the information Google processes in the course of serving
-                    ads in Moa, Lonely Candle, Swing Golf and Cloud Minesweeper follow
+                    ads in Moa, Lonely Candle, Swing Golf, Cloud Minesweeper
+                    and Glass Camera follow
                     Google's Privacy Policy.
                   </li>
                   <li>
                     Microphone and sensor input is used and discarded as soon as
-                    the screen is drawn, and is not kept anywhere.
+                    the screen is drawn, and is not kept anywhere. The exception is
+                    sound recorded with a Glass Camera video, which stays inside
+                    that video file.
                   </li>
                   <li>
                     Information that remains on the device (Section 4 above) is
@@ -628,8 +681,8 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >8. Secure data handling</h2>
                 <p >
                   letspets does not store account or contact information on its
-                  own servers. Ad requests in Moa, Lonely Candle, Swing Golf and
-                  Cloud Minesweeper are handled through the Google Mobile Ads SDK with
+                  own servers. Ad requests in Moa, Lonely Candle, Swing Golf,
+                  Cloud Minesweeper and Glass Camera are handled through the Google Mobile Ads SDK with
                   TLS applied, and the security of the ad information Google
                   processes follows Google's policies and technical safeguards.
                 </p>
@@ -647,7 +700,8 @@ export default function PrivacyPolicyEnPage() {
                 <h2 >9. Children's personal information</h2>
                 <p >
                   letspets does not ask for or store age. However, the ad SDK in
-                  Moa, Lonely Candle, Swing Golf and Cloud Minesweeper may process the
+                  Moa, Lonely Candle, Swing Golf, Cloud Minesweeper and Glass
+                  Camera may process the
                   information listed in Section 2 above. Parents and guardians
                   can send questions about their child's use of the apps and
                   ad-related choices to the contact below.
