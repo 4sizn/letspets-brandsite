@@ -1,9 +1,7 @@
 // English translation of Privacy.jsx. Keep it in step with the Korean page;
 // the Korean version prevails. Update only the effective date on revision
 // (the first-written date is fixed).
-// Before publishing: this date also dates the Swing Golf correction. Set it to
-// the actual publication date, the same as in Privacy.jsx.
-const EFFECTIVE_DATE = "December 31, 2026";
+const EFFECTIVE_DATE = "January 7, 2027";
 const FIRST_WRITTEN_DATE = "July 29, 2026";
 
 export default function PrivacyPolicyEnPage() {
@@ -20,14 +18,17 @@ export default function PrivacyPolicyEnPage() {
               Effective date: {EFFECTIVE_DATE} ｜ First written: {FIRST_WRITTEN_DATE}
             </p>
             <p >
-              <strong >Notice of changes (posted December 24, 2026)</strong>:
-              This revised policy takes effect on December 31, 2026. The only
-              changes are in Sections 2, 4 and 5, about Moa's ad consent check
-              and consent form, and the Glass Camera and Swing Golf corrections below; nothing
-              changes for the other apps. The previous
-              policy applies through December 30, 2026, and versions of Moa
-              released until then have no consent form. The form is included
-              starting with versions released on or after the effective date.
+              <strong >Notice of changes (posted December 31, 2026)</strong>:
+              This revised policy takes effect on {EFFECTIVE_DATE}. The only
+              changes are in Sections 2 and 3, about Moa's iCloud setting;
+              nothing changes for the other apps. With the setting on, Moa
+              downloads originals from your iCloud Photos not only when it
+              organizes screenshots but also when you open one. The setting is
+              still off by default. The policy in effect since December 31,
+              2026 applies through January 6, 2027, and versions of Moa
+              released until then do not download an original when you open a
+              screenshot. Downloading on opening is included starting with
+              versions released on or after the effective date.
             </p>
             <p >
               <strong >Glass Camera correction (posted December 29, 2026)</strong>:
@@ -40,7 +41,7 @@ export default function PrivacyPolicyEnPage() {
               version now available, without waiting for the effective date.
             </p>
             <p >
-              <strong >Swing Golf correction (posted {EFFECTIVE_DATE})</strong>:
+              <strong >Swing Golf correction (posted December 31, 2026)</strong>:
               The previous policy described saving a score card image, which the
               game no longer does, and left out Game Center sign-in and
               leaderboards, the new-version check, friend challenge links, and
@@ -131,12 +132,15 @@ export default function PrivacyPolicyEnPage() {
                   Apart from ad requests, the ad consent check, the new-version check and, if you turn it on,
                   the iCloud original download, Moa performs no network requests. The new-version check runs when you open
                   the app and sends only the app bundle ID and device region to
-                  Apple's App Store lookup address (itunes.apple.com) to get the latest version number. Moa's ‘Download iCloud originals’
-                  setting is off by default; while it is off, screenshots whose original
-                  is stored only in iCloud are skipped and nothing is downloaded. If you
-                  turn it on, Moa asks Apple Photos (PhotoKit) to download those originals
-                  from your iCloud Photos for on-device analysis, and no images or analysis
-                  results are sent to Apple or anywhere else. letspets: Games for Dogs creates no account
+                  Apple's App Store lookup address (itunes.apple.com) to get the latest version number. Moa's ‘Also organize and
+                  view screenshots stored only in iCloud’ setting is off by default; while
+                  it is off, screenshots whose original is stored only in iCloud are
+                  skipped, and opening one downloads nothing. If you turn it on, Moa asks
+                  Apple Photos (PhotoKit) to download those originals from your iCloud
+                  Photos when screenshots are organized and when you open one, so they can
+                  be analyzed or shown on the device. This uses data and storage, and no
+                  images or analysis results are sent to Apple or anywhere else. Library
+                  thumbnails are never downloaded from iCloud, whatever the setting. letspets: Games for Dogs creates no account
                   and does not collect any information, including photos, or
                   send it off the device. Moa, Cloud Minesweeper and Glass
                   Camera do not send photos, videos or analysis results to a
@@ -319,8 +323,9 @@ export default function PrivacyPolicyEnPage() {
                         Does not copy original photos and does not touch albums in
                         the Photos app. Images and recognized text are not sent outside the device.
                         Originals stored only in iCloud are downloaded from your iCloud
-                        Photos only if you turn on ‘Download iCloud originals’, which is
-                        off by default. Originals are deleted only when you
+                        Photos, when they are organized or when you open them, only if you
+                        turn on ‘Also organize and view screenshots stored only in iCloud’,
+                        which is off by default. Originals are deleted only when you
                         choose ‘Also delete original’ and allow it in the iOS
                         confirmation dialog, and deleted originals are moved to
                         ‘Recently Deleted’ in the Photos app. ‘Remove from Moa
