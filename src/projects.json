@@ -306,65 +306,65 @@
       "slug": "swing-golf",
       "title": "Swing Golf",
       "tagline": "폰을 골프채처럼 휘둘러 치는 3홀 스피드 골프",
-      "summary": "화면을 눌러 방향을 조준하고 폰을 쥔 채로 팔을 휘두르면 그 세기가 그대로 비거리가 됩니다. 버튼을 누르는 골프가 아니라 몸으로 치는 골프입니다. 코스는 파4·파3·파5 세 홀. 점수는 타수와 홀아웃까지 걸린 시간으로 매겨집니다. Godot 4.7로 만들었고 저장소를 만든 지 이틀 만에 iOS와 Android 양쪽 스토어에 올렸습니다. 회원가입도 인터넷 연결도 필요 없고 광고와 데이터 수집이 없습니다.",
+      "summary": "화면에서 방향을 조준하고 폰을 쥔 채로 팔을 휘두르면 그 세기가 비거리가 됩니다. 버튼을 누르는 골프가 아니라 몸으로 치는 골프입니다. 한 라운드는 3홀, 몇 분이면 끝납니다. 코스 4개를 돌고, 날마다 바뀌는 오늘의 챌린지에 도전하고, 친구에게 도전 링크를 보내 보세요. 회원가입은 필요 없습니다. 무료이며 광고로 운영됩니다.",
       "heroImage": "/assets/projects/golf-aim.png",
       "heroAlt": "드라이버로 어드레스한 조준 화면 — 조준 리본과 클럽 선택 버튼",
       "meta": [
         {
-          "label": "최신 버전",
-          "value": "1.0"
-        },
-        {
-          "label": "스토어 제출",
-          "value": "2026.08.01"
+          "label": "가격",
+          "value": "무료 · 광고 포함"
         },
         {
           "label": "플랫폼",
-          "value": "iOS·Android"
+          "value": "iPhone"
         },
         {
           "label": "코스",
-          "value": "3홀"
+          "value": "4개 · 각 3홀"
+        },
+        {
+          "label": "언어",
+          "value": "8개"
         }
       ],
       "features": [
         {
           "title": "진짜 스윙",
-          "body": "가속도계가 백스윙에서 임팩트까지의 궤적을 읽어 파워를 계산한다. 살살 치면 짧게, 힘껏 휘두르면 멀리 날아간다. 사람마다 스윙 크기가 다르니 튜토리얼에서 최대 스윙을 등록하고 설정에서 스윙·퍼터 감도를 50~200%로 조정한다."
+          "body": "가속도계가 백스윙에서 임팩트까지의 움직임을 읽어 파워를 계산한다. 살살 치면 짧게, 힘껏 휘두르면 멀리 날아간다. 사람마다 스윙 크기가 다르니 가이드에서 최대 스윙을 등록하고 설정에서 스윙·퍼팅 민감도를 50~200%로 조정한다."
         },
         {
           "title": "방향은 화면에서",
-          "body": "스윙 전 화면 조준으로 방향이 100% 고정된다. 모션은 세기만 정하므로 임팩트 순간을 맞출 필요가 없다. 휘두르는 사람은 세기에만 집중하면 된다."
+          "body": "스윙 전 화면 조준으로 방향이 정해진다. 모션은 세기만 정하므로 임팩트 순간을 맞출 필요가 없다. 조준 리본이 바람까지 반영한 궤적을 미리 보여주고, 남은 거리에 맞는 클럽을 추천한다."
         },
         {
-          "title": "3홀 스피드 라운드",
-          "body": "파4·파3·파5 세 홀을 도는 짧은 코스. 점수는 타수와 홀아웃까지 걸린 시간으로 매겨진다. 한 라운드가 몇 분이면 끝난다."
+          "title": "코스 4개",
+          "body": "완만한 언덕의 그린힐, 벙커가 많은 샌드베이, 강풍과 급경사의 스톰릿지, 섬에서 섬으로 물을 넘기는 코랄 아일. 코스마다 파3·파4·파5가 섞인 세 홀이라 한 라운드가 짧다."
+        },
+        {
+          "title": "오늘의 챌린지",
+          "body": "네 코스 중 하나가 날마다 돌아가며 열린다. 그날 처음 완주한 기록이 남고, 날마다 이어 가면 연속 기록이 쌓인다."
+        },
+        {
+          "title": "친구에게 도전장",
+          "body": "라운드가 끝나면 도전 링크를 보낼 수 있다. 친구는 같은 코스, 같은 바람에서 내 고스트와 겨룬다. 고스트는 이기면 약을 올리고 지면 운다. 앱이 없던 친구는 설치한 뒤 링크를 한 번 더 누르면 된다."
         },
         {
           "title": "클래식 & 패스트",
-          "body": "클래식은 공이 완전히 멈춘 뒤 다음 샷을 치는 정석 골프다. 패스트 모드는 공이 땅에 닿는 순간부터, 굴러가는 공을 그 자리에서 바로 다시 칠 수 있다."
-        },
-        {
-          "title": "바람과 클럽",
-          "body": "홀마다 고정된 바람이 공의 비행에 실제로 반영되고 조준 리본이 그 궤적을 미리 보여준다. 남은 거리에 맞는 클럽이 자동 추천되고 그린에 올라가면 퍼터로 바뀐다."
-        },
-        {
-          "title": "기록과 공유",
-          "body": "홀별 최고 기록은 기기에 저장된다. 라운드가 끝나면 스코어 카드 이미지를 만들어 친구에게 보낼 수 있다."
+          "body": "클래식은 공이 완전히 멈춘 뒤 다음 샷을 치고 타수로 겨룬다. 패스트는 공이 땅에 닿는 순간부터 굴러가는 공을 바로 다시 칠 수 있고 시간으로 겨룬다. Game Center에 로그인하면 순위표에도 오른다."
         }
       ],
       "gallery": [
         {
-          "src": "/assets/projects/golf-aim.png",
-          "alt": "드라이버로 어드레스한 조준 화면 — 조준 리본과 클럽 선택 버튼"
+          "src": "/assets/projects/golf-challenge-ko.webp",
+          "alt": "친구의 고스트가 말을 거는 도전 라운드"
         },
         {
-          "src": "/assets/projects/golf-fast.png",
-          "alt": "패스트 모드에서 굴러가는 중에도 바로 스윙하라는 안내가 뜬 화면"
+          "src": "/assets/projects/golf-courses-ko.webp",
+          "alt": "그린힐, 샌드베이, 스톰릿지, 코랄 아일을 고르는 코스 선택 화면"
         },
         {
-          "src": "/assets/projects/golf-holeout.png",
-          "alt": "이글로 홀아웃하고 신기록이 표시된 결과 카드"
+          "src": "/assets/projects/golf-putt-ko.webp",
+          "alt": "그린에 올라와 퍼터로 바뀐 퍼팅 조준 화면"
         }
       ],
       "notes": [
@@ -382,26 +382,172 @@
         },
         {
           "title": "푸시할 때마다 게임을 완주시킨다",
-          "body": "pre-push 훅이 유닛 테스트와 proof 하니스를 돌린다. 메뉴에서 튜토리얼, 클래식 샷, 퍼팅 홀아웃, 공유 카드, 홀 전환, 패스트 모드까지 자동으로 완주하며 스크린샷을 남기고 게이트를 집계한다. 마지막 푸시는 유닛 41종 전부 통과에 스크린샷 18장이었다."
+          "body": "pre-push 훅이 유닛 테스트와 proof 하니스를 돌린다. 메뉴에서 튜토리얼, 클래식 샷, 퍼팅 홀아웃, 친구 도전 링크, 홀 전환, 패스트 모드까지 자동으로 완주하며 스크린샷을 남기고, 하나라도 어긋나면 푸시를 막는다."
         },
         {
           "title": "스토어마다 스크린샷 규격이 다르다",
-          "body": "App Store의 이 앱 iPhone 슬롯은 6.5\"(1284×2778)만 받고 알파 채널이 있으면 그대로 거부한다. Play는 종횡비 상한이 2:1이라 같은 이미지를 쓸 수 없어 1080×1920으로 다시 뽑았다. 이 페이지의 화면들도 그때 아이폰 실기에서 캡처한 것이다."
+          "body": "App Store의 이 앱 iPhone 슬롯은 6.5\"(1284×2778)만 받고 알파 채널이 있으면 그대로 거부한다. Play는 종횡비 상한이 2:1이라 같은 이미지를 쓸 수 없어 1080×1920으로 다시 뽑았다."
         },
         {
-          "title": "심사에 올리기 전에 걷어낸 것",
+          "title": "첫 심사에 올리기 전에 걷어낸 것",
           "body": "가속도계 없는 기기에 지원을 선언하면 심사에서 걸리므로 iPhone 전용으로 좁히고 아이콘 알파를 제거했다. 배포 번들에서 빌드·문서·테스트·도구 폴더를 빼서 pck를 1.91MB에서 1.43MB로 줄였다 — 학습용 레퍼런스 이미지가 그대로 실려 나가고 있었다."
         }
       ],
       "caveats": [
-        "iOS는 App Store 심사 대기 중입니다. 수동 출시로 걸어 둬서 심사를 통과해도 직접 출시 버튼을 눌러야 공개됩니다.",
-        "Android는 Google Play 내부 테스트 트랙에 배포된 상태입니다. 프로덕션 공개는 비공개 테스트를 거쳐 액세스 권한을 신청해야 합니다.",
-        "iPhone 전용입니다. iPad는 지원하지 않습니다.",
+        "유럽연합(EU) 27개국의 App Store에서는 아직 받을 수 없습니다.",
+        "iPhone용 게임입니다. iPad 전용 화면은 없고, 스토어 링크는 App Store용만 있습니다.",
+        "한국어, 영어, 일본어, 중국어(간체), 스페인어, 독일어, 프랑스어, 포르투갈어를 지원합니다.",
         "팔을 휘두르는 게임입니다. 주변에 사람이나 물건이 없는 곳에서 폰을 꼭 쥐고 플레이해 주세요.",
         "저장소가 비공개라 소스 코드 링크를 제공하지 않습니다."
       ],
-      "links": [],
-      "linkNotice": "두 스토어 모두 심사·테스트 단계라 아직 받을 수 있는 링크가 없습니다. 공개되면 이 자리에 스토어 링크를 답니다."
+      "links": [
+        {
+          "label": "App Store에서 받기",
+          "href": "https://apps.apple.com/kr/app/id6796625813"
+        }
+      ],
+      "linkNotice": "iPhone용 무료 게임입니다. EU 27개국에서는 아직 받을 수 없습니다.",
+      "page": {
+        "title": "폰스윙 골프",
+        "heroImage": "/assets/projects/golf-flight-ko.webp",
+        "heroAlt": "코랄 아일에서 바다를 건너 섬으로 날아가는 공",
+        "seo": {
+          "title": "폰스윙 골프 (Swing Golf) — 폰을 휘둘러 치는 모션 골프 게임",
+          "description": "폰을 골프채처럼 휘둘러 치는 iPhone 모션 골프 게임. 3홀 라운드, 코스 4개, 날마다 바뀌는 오늘의 챌린지, 친구에게 보내는 도전 링크. App Store에서 무료로 받으세요."
+        }
+      },
+      "privacy": {
+        "title": "광고와 개인정보",
+        "items": [
+          "3홀 라운드를 마치면 전면 광고가 나올 수 있습니다. 광고를 닫으면 결과를 볼 수 있습니다.",
+          "광고는 Google AdMob으로 제공합니다. 이 과정에서 Google이 광고 식별자, 기기·앱 정보, IP 주소, 광고 표시·상호작용 정보 등을 처리할 수 있습니다.",
+          "필요한 지역에서는 Google의 동의 창으로 광고 관련 동의를 먼저 요청합니다.",
+          "스윙에 쓰는 센서 값은 기기 안에서 바로 계산하고, 저장하거나 전송하지 않습니다. 민감도 설정과 등록한 최대 스윙 값은 기기에 남습니다."
+        ],
+        "label": "개인정보처리방침 보기",
+        "href": "/privacy"
+      },
+      "en": {
+        "title": "PhoneSwing Golf",
+        "tagline": "Swing your phone like a club: quick 3-hole golf",
+        "heroImage": "/assets/projects/golf-flight-en.webp",
+        "heroAlt": "A ball flying over open water toward an island on Coral Isle",
+        "seo": {
+          "title": "PhoneSwing Golf (Swing Golf) — a motion golf game you swing",
+          "description": "Swing your iPhone like a golf club. Quick 3-hole rounds, four courses, a daily challenge and challenge links for friends. Free on the App Store."
+        },
+        "summary": "Aim on screen, hold your phone tight and swing your arm. How hard you swing sets how far the ball goes. A round is three holes and takes a few minutes. Play four courses, take on a daily challenge that changes every day, and send friends a link to beat your round. No sign-up needed. The game is free and supported by ads.",
+        "meta": [
+          {
+            "label": "Price",
+            "value": "Free · with ads"
+          },
+          {
+            "label": "Platform",
+            "value": "iPhone"
+          },
+          {
+            "label": "Courses",
+            "value": "4 · 3 holes each"
+          },
+          {
+            "label": "Languages",
+            "value": "8"
+          }
+        ],
+        "features": [
+          {
+            "title": "A real swing",
+            "body": "The accelerometer reads your movement from backswing to impact and turns it into power. Swing softly for a short shot, hard for a long one. Register your biggest swing in the guide, then set swing and putting sensitivity from 50 to 200% in settings."
+          },
+          {
+            "title": "Aim on screen",
+            "body": "You set the direction on screen before you swing. Motion only decides power, so you never have to time the impact. The aim ribbon previews the flight with wind included, and the game suggests a club for the distance left."
+          },
+          {
+            "title": "Four courses",
+            "body": "Gentle hills at Greenhill, bunkers at Sand Bay, gales and steep ridges at Storm Ridge, and island-to-island shots over water at Coral Isle. Each has three holes that mix par 3, par 4 and par 5, so rounds stay short."
+          },
+          {
+            "title": "Daily Challenge",
+            "body": "One of the four courses comes up each day. Your first finish of the day is the one that counts, and playing day after day builds a streak."
+          },
+          {
+            "title": "Challenge a friend",
+            "body": "After a round you can send a challenge link. Your friend plays the same course in the same wind against your ghost, which teases when it wins and cries when it loses. A friend without the app taps the link again after installing."
+          },
+          {
+            "title": "Classic & Fast",
+            "body": "In Classic you wait for the ball to stop, and strokes decide the result. In Fast you can hit the ball again while it is still rolling, and time decides. Sign in to Game Center to appear on the leaderboards."
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/projects/golf-challenge-en.webp",
+            "alt": "A challenge round, with a friend’s ghost talking back"
+          },
+          {
+            "src": "/assets/projects/golf-courses-en.webp",
+            "alt": "Choosing between Greenhill, Sand Bay, Storm Ridge and Coral Isle"
+          },
+          {
+            "src": "/assets/projects/golf-putt-en.webp",
+            "alt": "Lining up a putt after the game switches to the putter"
+          }
+        ],
+        "notes": [
+          {
+            "title": "Motion only sets the power",
+            "body": "If motion also set the direction, the game would have to catch impact to the millisecond. Fixing direction on screen removed that need, and sampling at 60 Hz is enough to read the peak and impulse of a swing reliably."
+          },
+          {
+            "title": "The ball is not a RigidBody",
+            "body": "A custom deterministic integrator handles drag, Magnus force, bounce, roll and holing out in fixed 1/240-second steps. The aim ribbon, the real shot and the tests all run the same code. Each club’s top ball speed is solved by binary search from its target carry, not tuned by hand."
+          },
+          {
+            "title": "Sensor sampling rate is the frame rate",
+            "body": "Godot updates sensors once per frame, so when frames drop, the swing itself blurs. Turning off real shadows, lowering 3D scale to 0.7 and skipping 3D rendering while waiting for a swing took a Galaxy A20s from 21 fps to 52 fps during the swing."
+          },
+          {
+            "title": "Every push plays the game through",
+            "body": "A pre-push hook runs unit tests and an automated playthrough: menu, tutorial, classic shot, putting out, challenge link, next hole and fast mode. It saves screenshots along the way and blocks the push if anything is off."
+          },
+          {
+            "title": "Each store wants different screenshots",
+            "body": "This app’s iPhone slot on the App Store took only 6.5-inch images (1284×2778) and rejected any with an alpha channel. Google Play caps the aspect ratio at 2:1, so the same images had to be made again at 1080×1920."
+          },
+          {
+            "title": "What was removed before the first review",
+            "body": "Declaring support for devices without an accelerometer can fail review, so the app was limited to iPhone. Dropping build, document, test and tool folders cut the game package from 1.91 MB to 1.43 MB."
+          }
+        ],
+        "privacy": {
+          "title": "Ads and privacy",
+          "items": [
+            "A full-screen ad may appear after you finish a 3-hole round. Close it to see your result.",
+            "Ads are served through Google AdMob. In doing so, Google may process advertising identifiers, device and app information, IP address, and ad display and interaction information.",
+            "Where it is required, Google’s consent form asks for ad consent first.",
+            "Sensor values used for your swing are calculated on the device right away and are not stored or sent. Your sensitivity settings and registered maximum swing stay on the device."
+          ],
+          "label": "Read the privacy policy",
+          "href": "/privacy/en"
+        },
+        "caveats": [
+          "The game is not yet available on the App Store in the 27 European Union countries.",
+          "It is made for iPhone. There is no dedicated iPad layout, and the App Store is the only store link.",
+          "It supports English, Korean, Japanese, Simplified Chinese, Spanish, German, French and Portuguese.",
+          "You swing your arm to play. Hold your phone tightly and make sure no people or objects are nearby.",
+          "The repository is private, so there is no source code link."
+        ],
+        "links": [
+          {
+            "label": "Get it on the App Store",
+            "href": "https://apps.apple.com/app/id6796625813"
+          }
+        ],
+        "linkNotice": "Free for iPhone. Not yet available in the 27 EU countries."
+      },
+      "shareImage": "/assets/projects/golf-share.png"
     },
     {
       "slug": "garden-eel-cove",
