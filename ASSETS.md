@@ -37,3 +37,9 @@ No Hidee logos, people, mask illustrations, app screenshots, or video were reuse
 
 - `public/assets/projects/letspets-home.png`, `letspets-fever.png`, `letspets-dex.png`: raw iPad App Store captures (2732×2048, Korean UI) from the `4sizn/letspets-touch-game` repository's `appstore/screens-ipad/` (`1-01_start`, `2-11_fever`, `5-20_dex`), resized to 1200×900. No framing or edits; no invented screens.
 - The app is in App Store review (1.0 build 2, submitted 2026-10-20), so the project page carries no store link.
+
+## December 31 update: Swing Golf
+
+- `public/assets/projects/golf-{flight,challenge,courses,putt}-{ko,en}.webp`: real game captures from an automated desktop playthrough of the game. Cropped to the top 1310 of 1712 pixels because the lower part shows a desktop-only shot button and the version number. No other edits.
+- `golf-share.png`: link preview image, cropped from the same Coral Isle capture.
+- `golf-aim.png` is still used by the home card and the challenge link page.
