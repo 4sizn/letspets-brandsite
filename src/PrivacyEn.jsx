@@ -1,6 +1,8 @@
 // English translation of Privacy.jsx. Keep it in step with the Korean page;
 // the Korean version prevails. Update only the effective date on revision
 // (the first-written date is fixed).
+// Before publishing: this date also dates the Swing Golf correction. Set it to
+// the actual publication date, the same as in Privacy.jsx.
 const EFFECTIVE_DATE = "December 31, 2026";
 const FIRST_WRITTEN_DATE = "July 29, 2026";
 
@@ -19,9 +21,9 @@ export default function PrivacyPolicyEnPage() {
             </p>
             <p >
               <strong >Notice of changes (posted December 24, 2026)</strong>:
-              This revised policy takes effect on {EFFECTIVE_DATE}. The only
+              This revised policy takes effect on December 31, 2026. The only
               changes are in Sections 2, 4 and 5, about Moa's ad consent check
-              and consent form, and the Glass Camera correction below; nothing
+              and consent form, and the Glass Camera and Swing Golf corrections below; nothing
               changes for the other apps. The previous
               policy applies through December 30, 2026, and versions of Moa
               released until then have no consent form. The form is included
@@ -36,6 +38,15 @@ export default function PrivacyPolicyEnPage() {
               9 on this point, and Sections 3, 4 and 7 on how captures are kept.
               What this policy says about Glass Camera already applies to the
               version now available, without waiting for the effective date.
+            </p>
+            <p >
+              <strong >Swing Golf correction (posted {EFFECTIVE_DATE})</strong>:
+              The previous policy described saving a score card image, which the
+              game no longer does, and left out Game Center sign-in and
+              leaderboards, the new-version check, friend challenge links, and
+              the nickname, ghost and streak stored on the device. We corrected
+              Sections 2, 4, 5 and 7 on these points. What this policy says about
+              Swing Golf applies to the version now available.
             </p>
             <p >
               <a href="/privacy" lang="ko">한국어</a>
@@ -132,7 +143,8 @@ export default function PrivacyPolicyEnPage() {
                   server, and none of the three apps creates an account. Lonely
                   Candle, Swing Golf and Cloud Minesweeper also do not directly
                   collect or ask for accounts, contacts, location, photos or
-                  files, or payment information. However, to serve and measure
+                  files, or payment information. How Swing Golf uses Apple Game
+                  Center is described separately later in this section. However, to serve and measure
                   the ads shown in Moa, Lonely Candle, Swing Golf, Cloud
                   Minesweeper and Glass Camera (since version 1.0.2) and to
                   prevent fraud, the
@@ -172,6 +184,44 @@ export default function PrivacyPolicyEnPage() {
                   Privacy &amp; Security &gt; Tracking. The app does not put camera
                   frames, photos or videos you take, or recorded sound into ad
                   requests.
+                </p>
+                <p >
+                  Swing Golf does not create an account of its own, but it asks
+                  you to sign in to Apple Game Center when you open the app. If
+                  you are signed in, finishing a 3-hole course, or the daily
+                  challenge for the first time that day, sends your score
+                  (strokes or time) and the time you took to a Game Center
+                  leaderboard. Leaderboard scores and your Game Center nickname
+                  are visible to other Game Center users. To show rankings on the
+                  results screen, the game receives your rank and the nicknames
+                  and scores of the top five players. If you have never set an
+                  in-game nickname, the game saves up to 12 characters of your
+                  Game Center nickname as your in-game nickname; you can change or
+                  clear it in the game's settings. If you do not sign in, no
+                  scores are sent and you can still play.
+                </p>
+                <p >
+                  Swing Golf checks for a new version when you open the app or
+                  return to it. It sends the app ID and the country code of your
+                  App Store to Apple's App Store lookup address
+                  (itunes.apple.com), and your IP address may be passed to Apple
+                  in the process. Your nickname and game records are not included
+                  in this request.
+                </p>
+                <p >
+                  When you share a challenge link with a friend from Swing Golf's
+                  results screen, the link address itself contains your in-game
+                  nickname (if you have one), the course and game mode, your total
+                  strokes and time, and the wind and shot records for each hole
+                  (when each shot was hit, the ball's position and direction, the
+                  type of shot, speed, launch angle and spin). The link is not
+                  encrypted, so anyone who receives it, or has it forwarded to
+                  them, can see this information. The record is only in the part
+                  of the address after the #, so opening the link does not send it
+                  to the letspets website server; the web page or the game reads
+                  it on the device of the person who opens it. Sharing happens
+                  only when you choose it yourself, and the messenger or other
+                  service you use to send the link receives the whole link.
                 </p>
               </section>
 
@@ -531,14 +581,22 @@ export default function PrivacyPolicyEnPage() {
                   </li>
                   <li>
                     <strong >Swing Golf</strong>: Records
-                    best records per hole (strokes and time), swing and putter
-                    sensitivity settings, the maximum swing value registered
-                    through calibration, and the game mode selection, only in the
-                    app's storage area on the device. The score card image created
-                    after a round is also saved on the device, and sharing happens
-                    only when you choose it yourself. None of this is information
-                    that can identify you, and it disappears when you delete the
-                    app.
+                    your in-game nickname, best records per course and per hole
+                    (strokes and time), the ghost (the shot records of a round to
+                    replay, with your nickname at the time), daily challenge
+                    results by date and your streak, swing and putter sensitivity
+                    settings, the maximum swing value registered through
+                    calibration, settings such as game mode, course and language,
+                    and the number of rounds finished and the app version in which
+                    a rating was requested, in the app's storage area on the
+                    device. When it finds a new version that you need to update
+                    to, it also stores the app information received from Apple.
+                    The nickname may contain a name you entered or your Game
+                    Center nickname; the other values are not information that can
+                    identify you. This information stored on the device disappears
+                    when you delete the app. What leaves the device through
+                    leaderboards and challenge links is described in Section 2
+                    above, and its deletion in Section 7 below.
                   </li>
                 </ul>
               </section>
@@ -612,6 +670,16 @@ export default function PrivacyPolicyEnPage() {
                     aggregated statistics Apple provides.
                   </li>
                   <li>
+                    <strong >Apple Game Center</strong>:
+                    Used for sign-in and leaderboards in Swing Golf. Apple
+                    processes the scores sent to Game Center and your nickname;
+                    see Apple's{" "}
+                    <a href="https://www.apple.com/legal/privacy/data/en/game-center/">
+                      Game Center &amp; Privacy
+                    </a>{" "}
+                    page for how it does so.
+                  </li>
+                  <li>
                     <strong >Google Play</strong>:
                     Android apps are distributed through Google Play.
                     Installation history and device information are processed by
@@ -673,6 +741,18 @@ export default function PrivacyPolicyEnPage() {
                     Information that remains on the device (Section 4 above) is
                     removed when you delete the app. The Windows state file is
                     deleted when you clear the app data folder.
+                  </li>
+                  <li>
+                    Scores that Swing Golf sent to Game Center leaderboards are
+                    stored by Apple, not on the device, so deleting the app does
+                    not remove them, and the game has no feature to delete them.
+                    Their retention and deletion follow Apple's policies.
+                  </li>
+                  <li>
+                    A Swing Golf challenge link you have already sent carries the
+                    record in the link itself. Changing your nickname or deleting
+                    the app does not change or remove it, and letspets cannot take
+                    it back.
                   </li>
                 </ul>
               </section>
